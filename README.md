@@ -73,4 +73,8 @@ npm install -g @deepseek-ai/dsh@0.2.0-rc.2
 
 服务监听回环地址，启动器为本地模型创建随机密钥。项目数据目录可能包含密钥、DSH 历史、缓存和日志，请勿分享。只选择可信的工作区和只读模式。DSH 是独立应用，切换提供商、权限或插件会改变数据的去向。下载组件需要网络。
 
-[固定版本的模型](https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF/tree/a31d2884817f3a887bf3df014d9ac4106a287b18) 为第三方 Heretic v3 变体，其输出可能有误或包含不适宜内容。运行库来自 [llama.cpp b13409](https://github.com/ggml-org/llama.cpp/releases/tag/b13409)，工具环境来自 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)。仓库只包含集成代码、配置示例、测试和文档。模型、运行库及依赖遵循各自上游条款。下载文件的名称、字节数与 SHA-256 记录在 [config.py](qwen_dsh/config.py)。
+[固定版本的模型](https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF/tree/a31d2884817f3a887bf3df014d9ac4106a287b18) 为第三方 Heretic v3 变体，其输出可能有误或包含不适宜内容。运行库来自 [llama.cpp b13409](https://github.com/ggml-org/llama.cpp/releases/tag/b13409)，工具环境来自 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness)。仓库只包含集成代码、配置示例、测试和文档。下载文件的名称、字节数与 SHA-256 记录在 [config.py](qwen_dsh/config.py)。
+
+## 许可证
+
+本仓库的集成代码、测试、配置示例和文档采用 [MIT 许可证](LICENSE)。模型权重、llama.cpp、DeepSeek Harness 及其他第三方组件遵循各自的许可条款。

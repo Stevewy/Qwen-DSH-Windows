@@ -69,4 +69,8 @@ Stop the service, merge the desired fields into `settings.json`, restart and cre
 
 Both services bind to loopback. The launcher generates a local API key. Keep the data directory private because it may contain keys, logs, DSH history and caches. Use a trusted workspace and read-only permissions. Changing providers, permissions or plugins in DSH can change where data goes. Downloads require network access.
 
-The [pinned third-party Heretic v3 model](https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF/tree/a31d2884817f3a887bf3df014d9ac4106a287b18) may generate inaccurate or inappropriate content. The runtime comes from [llama.cpp b13409](https://github.com/ggml-org/llama.cpp/releases/tag/b13409) and the workspace tools from [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). The repository contains integration code, settings examples, tests and documentation. Upstream terms apply to the model, runtime and dependencies. See [config.py](qwen_dsh/config.py) for pinned file names, sizes and SHA-256 values.
+The [pinned third-party Heretic v3 model](https://huggingface.co/OS-Software/Qwen4-35B-A3B-Uncensored-Heretic-v3-GGUF/tree/a31d2884817f3a887bf3df014d9ac4106a287b18) may generate inaccurate or inappropriate content. The runtime comes from [llama.cpp b13409](https://github.com/ggml-org/llama.cpp/releases/tag/b13409) and the workspace tools from [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness). The repository contains integration code, settings examples, tests and documentation. See [config.py](qwen_dsh/config.py) for pinned file names, sizes and SHA-256 values.
+
+## License
+
+The integration code, tests, settings examples and documentation in this repository are available under the [MIT License](LICENSE). Model weights, llama.cpp, DeepSeek Harness and other third-party components retain their respective licenses.
