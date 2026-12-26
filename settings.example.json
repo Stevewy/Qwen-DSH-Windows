@@ -1,0 +1,13 @@
+{
+  "data_dir": "%LOCALAPPDATA%\\Qwen-DSH-Windows",
+  "model_dir": null,
+  "archive_dir": null,
+  "workspace": "%USERPROFILE%\\Qwen-Workspace",
+  "dsh_entry": null,
+  "model_port": 18080,
+  "web_port": 13080,
+  "context": 32768,
+  "max_tokens": 4096,
+  "kv_cache": "f16",
+  "gpu": 0
+}

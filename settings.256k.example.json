@@ -1,0 +1,5 @@
+{
+  "context": 262144,
+  "max_tokens": 16384,
+  "kv_cache": "f16"
+}
