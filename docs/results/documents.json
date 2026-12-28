@@ -1,0 +1,156 @@
+{
+  "lines": 1100,
+  "chars": 44978,
+  "truth": {
+    "白桦港": [
+      "RB4827",
+      "[L0055]"
+    ],
+    "松露坡": [
+      "QN9016",
+      "[L0550]"
+    ],
+    "星砂湾": [
+      "TZ5374",
+      "[L1045]"
+    ]
+  },
+  "runs": [
+    {
+      "context": 65536,
+      "kv": "f16",
+      "method": "full",
+      "calls": [
+        {
+          "input": 36924,
+          "output": 49,
+          "elapsed_s": 118.45,
+          "finish": "stop"
+        }
+      ],
+      "answer": "白桦港 RB4827 [L0055]\n松露坡 QN9016 [L0550]\n星砂湾 TZ5374 [L1045]",
+      "marks": {
+        "白桦港": {
+          "answer": true,
+          "cited": true
+        },
+        "松露坡": {
+          "answer": true,
+          "cited": true
+        },
+        "星砂湾": {
+          "answer": true,
+          "cited": true
+        }
+      },
+      "elapsed_s": 118.451
+    },
+    {
+      "context": 65536,
+      "kv": "f16",
+      "method": "search",
+      "calls": [
+        {
+          "input": 3409,
+          "output": 49,
+          "elapsed_s": 12.878,
+          "finish": "stop"
+        }
+      ],
+      "answer": "白桦港 RB4827 [L0055]\n松露坡 QN9016 [L0550]\n星砂湾 TZ5374 [L1045]",
+      "marks": {
+        "白桦港": {
+          "answer": true,
+          "cited": true
+        },
+        "松露坡": {
+          "answer": true,
+          "cited": true
+        },
+        "星砂湾": {
+          "answer": true,
+          "cited": true
+        }
+      },
+      "elapsed_s": 12.89
+    },
+    {
+      "context": 65536,
+      "kv": "f16",
+      "method": "summary",
+      "calls": [
+        {
+          "input": 5097,
+          "output": 58,
+          "elapsed_s": 18.864,
+          "finish": "stop"
+        },
+        {
+          "input": 5125,
+          "output": 128,
+          "elapsed_s": 20.537,
+          "finish": "length"
+        },
+        {
+          "input": 5131,
+          "output": 55,
+          "elapsed_s": 19.055,
+          "finish": "stop"
+        },
+        {
+          "input": 5108,
+          "output": 65,
+          "elapsed_s": 19.145,
+          "finish": "stop"
+        },
+        {
+          "input": 5140,
+          "output": 42,
+          "elapsed_s": 18.201,
+          "finish": "stop"
+        },
+        {
+          "input": 5126,
+          "output": 117,
+          "elapsed_s": 19.734,
+          "finish": "stop"
+        },
+        {
+          "input": 5095,
+          "output": 65,
+          "elapsed_s": 18.247,
+          "finish": "stop"
+        },
+        {
+          "input": 1766,
+          "output": 56,
+          "elapsed_s": 7.08,
+          "finish": "stop"
+        },
+        {
+          "input": 699,
+          "output": 49,
+          "elapsed_s": 3.478,
+          "finish": "stop"
+        }
+      ],
+      "answer": "白桦港 RB4827 [L0055]\n松露坡 QN9016 [L0550]\n星砂湾 TZ5374 [L1045]",
+      "marks": {
+        "白桦港": {
+          "answer": true,
+          "cited": true
+        },
+        "松露坡": {
+          "answer": true,
+          "cited": true
+        },
+        "星砂湾": {
+          "answer": true,
+          "cited": true
+        }
+      },
+      "elapsed_s": 144.751
+    }
+  ],
+  "source_tokens": 36811
+}

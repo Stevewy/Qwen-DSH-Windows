@@ -1,0 +1,30 @@
+{
+  "lines": 1100,
+  "chars": 44978,
+  "truth": {
+    "白桦港": [
+      "RB4827",
+      "[L0055]"
+    ],
+    "松露坡": [
+      "QN9016",
+      "[L0550]"
+    ],
+    "星砂湾": [
+      "TZ5374",
+      "[L1045]"
+    ]
+  },
+  "runs": [
+    {
+      "context": 32768,
+      "kv": "f16",
+      "method": "full",
+      "calls": [],
+      "error": "context_overflow",
+      "prompt_tokens": 36924,
+      "elapsed_s": 0.019
+    }
+  ],
+  "source_tokens": 36811
+}
