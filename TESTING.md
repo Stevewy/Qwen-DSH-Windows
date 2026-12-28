@@ -1,6 +1,12 @@
 # 验证记录 · Test notes
 
-## 实测范围
+## v0.1.0 复现材料
+
+后续对照测试覆盖 32K、64K、128K、256K 的 FP16 和 Q8_0，以及实际的 135,738 token 请求。请参阅[硬件与性能记录](docs/hardware.md)、[详细方法](benchmarks/README.md)和[原始数据](docs/results/)。
+
+离线测试会用随附的 JSON 复算短测中位数，核对 CSV、内存峰值和文档耗时，重新生成测试档案并核对答案与行号，同时检查 Agent 任务和工具调用统计。这些检查验证已保存数据的一致性。要在自己的机器上测量速度，请按复现指南运行推理脚本。
+
+## 首轮原型验证
 
 验证环境为 Windows x64、RTX 4070 12 GB、32 GB 内存、Python 3.12、Node.js 24、DSH 0.2.0-rc.2、llama.cpp b13409，两片 GSQ-RCO-IQ3_XXS 权重。测试使用临时端口、独立的 DSH 数据目录和生成的 TXT。
 
@@ -13,7 +19,7 @@
 
 256K 下有一次阅读器请求处理了约 950 个输入 token、生成了 44 个 token，服务器记录总耗时约 152 秒。这是单次观察结果。实际速度与可用内存、显存和其他负载有关。
 
-这些检查覆盖配置加载、短请求和工具调用。此次发布验证没有让模型逐字阅读 256K 真实文档，也未实测 Q8、全新电脑的联网全量下载、所有 GPU 或图形界面的每个按键。断点续传与摘要分批另有离线测试。
+这些检查覆盖配置加载、短请求和工具调用。首轮只测了 FP16。后续 Q8_0 测试也没有覆盖填满 256K 的真实文档、全新电脑的联网全量下载、所有 GPU 或图形界面的每个按键。断点续传与摘要分批另有离线测试。
 
 ## Reproduce the checks
 
@@ -49,4 +55,4 @@ The probe places three random labels around repeated filler. The token argument 
 
 ## Limits of the results
 
-On the RTX 4070 system above, both FP16 KV settings passed the short chat and DSH read checks. The desktop reader backend and managed shutdown were also exercised at 256K. One short TXT query took roughly 152 seconds at that setting. This observation is not a benchmark. Existing weights and ZIPs were verified locally. Full network downloads, Q8, an entire 256K document, other hardware and interactive browser sign-in were outside the release checks.
+On the RTX 4070 system above, both FP16 KV settings passed the short chat and DSH read checks. The desktop reader backend and managed shutdown were also exercised at 256K. One short TXT query took roughly 152 seconds at that setting. This observation is not a benchmark. Existing weights and ZIPs were verified locally. Follow-up measurements include Q8_0 and a 135,738-token prompt. The tests did not cover full network downloads, a full 256K document, other GPUs or interactive browser sign-in.
