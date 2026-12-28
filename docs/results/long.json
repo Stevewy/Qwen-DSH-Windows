@@ -1,0 +1,117 @@
+{
+  "lines": 4050,
+  "chars": 165701,
+  "truth": {
+    "白桦港": [
+      "RB4827",
+      "[L0202]"
+    ],
+    "松露坡": [
+      "QN9016",
+      "[L2025]"
+    ],
+    "星砂湾": [
+      "TZ5374",
+      "[L3847]"
+    ]
+  },
+  "runs": [
+    {
+      "context": 131072,
+      "kv": "q8_0",
+      "method": "full",
+      "calls": [],
+      "error": "context_overflow",
+      "prompt_tokens": 135738,
+      "elapsed_s": 0.082
+    },
+    {
+      "context": 131072,
+      "kv": "q8_0",
+      "method": "search",
+      "calls": [
+        {
+          "input": 3432,
+          "output": 49,
+          "elapsed_s": 12.792,
+          "finish": "stop"
+        }
+      ],
+      "answer": "白桦港 RB4827 [L0202]\n松露坡 QN9016 [L2025]\n星砂湾 TZ5374 [L3847]",
+      "marks": {
+        "白桦港": {
+          "answer": true,
+          "cited": true
+        },
+        "松露坡": {
+          "answer": true,
+          "cited": true
+        },
+        "星砂湾": {
+          "answer": true,
+          "cited": true
+        }
+      },
+      "elapsed_s": 12.835
+    },
+    {
+      "context": 262144,
+      "kv": "q8_0",
+      "method": "full",
+      "calls": [
+        {
+          "input": 135738,
+          "output": 49,
+          "elapsed_s": 481.153,
+          "finish": "stop"
+        }
+      ],
+      "answer": "白桦港 RB4827 [L0202]\n松露坡 QN9016 [L2025]\n星砂湾 TZ5374 [L3847]",
+      "marks": {
+        "白桦港": {
+          "answer": true,
+          "cited": true
+        },
+        "松露坡": {
+          "answer": true,
+          "cited": true
+        },
+        "星砂湾": {
+          "answer": true,
+          "cited": true
+        }
+      },
+      "elapsed_s": 481.153
+    },
+    {
+      "context": 262144,
+      "kv": "q8_0",
+      "method": "search",
+      "calls": [
+        {
+          "input": 3432,
+          "output": 49,
+          "elapsed_s": 15.931,
+          "finish": "stop"
+        }
+      ],
+      "answer": "白桦港 RB4827 [L0202]\n松露坡 QN9016 [L2025]\n星砂湾 TZ5374 [L3847]",
+      "marks": {
+        "白桦港": {
+          "answer": true,
+          "cited": true
+        },
+        "松露坡": {
+          "answer": true,
+          "cited": true
+        },
+        "星砂湾": {
+          "answer": true,
+          "cited": true
+        }
+      },
+      "elapsed_s": 15.975
+    }
+  ],
+  "source_tokens": 135625
+}

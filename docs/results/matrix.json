@@ -1,0 +1,423 @@
+{
+  "model": "qwen4-35b-a3b-heretic-v3-iq3-xxs",
+  "gpu": "NVIDIA GeForce RTX 4070, 610.88, 12282 MiB",
+  "trials": 3,
+  "samples": [
+    {
+      "context": 32768,
+      "kv": "f16",
+      "baseline": {
+        "gpu_mib": 1413,
+        "system_mib": 11421
+      },
+      "runs": [
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 1.2257,
+          "elapsed_s": 1.9134,
+          "decode_tps": 45.09,
+          "server_tps": 45.080810989247496,
+          "finish": "length"
+        },
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 0.9388,
+          "elapsed_s": 1.592,
+          "decode_tps": 47.476,
+          "server_tps": 47.472400924333584,
+          "finish": "length"
+        },
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 0.9106,
+          "elapsed_s": 1.5757,
+          "decode_tps": 46.624,
+          "server_tps": 46.61766298136496,
+          "finish": "length"
+        }
+      ],
+      "startup_s": 15.111,
+      "warmup": {
+        "input": 32,
+        "output": 8,
+        "ttft_s": 0.6627,
+        "elapsed_s": 0.8999,
+        "decode_tps": 29.531,
+        "server_tps": 29.510090343033724,
+        "finish": "length"
+      },
+      "peak": {
+        "gpu_mib": 11184,
+        "system_mib": 24662,
+        "working_set_mib": 13387
+      }
+    },
+    {
+      "context": 32768,
+      "kv": "q8_0",
+      "baseline": {
+        "gpu_mib": 1473,
+        "system_mib": 11263
+      },
+      "runs": [
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 1.1902,
+          "elapsed_s": 1.8389,
+          "decode_tps": 47.796,
+          "server_tps": 47.78979888202703,
+          "finish": "length"
+        },
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 0.9291,
+          "elapsed_s": 1.5724,
+          "decode_tps": 48.207,
+          "server_tps": 48.20003949293558,
+          "finish": "length"
+        },
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 0.9498,
+          "elapsed_s": 1.5888,
+          "decode_tps": 48.538,
+          "server_tps": 48.5333533729115,
+          "finish": "length"
+        }
+      ],
+      "startup_s": 7.854,
+      "warmup": {
+        "input": 32,
+        "output": 8,
+        "ttft_s": 0.6193,
+        "elapsed_s": 0.8707,
+        "decode_tps": 27.892,
+        "server_tps": 27.904900100457642,
+        "finish": "length"
+      },
+      "peak": {
+        "gpu_mib": 11123,
+        "system_mib": 25371,
+        "working_set_mib": 13482
+      }
+    },
+    {
+      "context": 65536,
+      "kv": "q8_0",
+      "baseline": {
+        "gpu_mib": 1444,
+        "system_mib": 11841
+      },
+      "runs": [
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 1.2238,
+          "elapsed_s": 1.9081,
+          "decode_tps": 45.317,
+          "server_tps": 45.31077344028625,
+          "finish": "length"
+        },
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 0.9058,
+          "elapsed_s": 1.6011,
+          "decode_tps": 44.614,
+          "server_tps": 44.61786240139093,
+          "finish": "length"
+        },
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 0.8833,
+          "elapsed_s": 1.5991,
+          "decode_tps": 43.328,
+          "server_tps": 43.329494246961346,
+          "finish": "length"
+        }
+      ],
+      "startup_s": 8.859,
+      "warmup": {
+        "input": 32,
+        "output": 8,
+        "ttft_s": 0.6092,
+        "elapsed_s": 0.8766,
+        "decode_tps": 26.204,
+        "server_tps": 26.193389536863457,
+        "finish": "length"
+      },
+      "peak": {
+        "gpu_mib": 11121,
+        "system_mib": 24272,
+        "working_set_mib": 13353
+      }
+    },
+    {
+      "context": 65536,
+      "kv": "f16",
+      "baseline": {
+        "gpu_mib": 1425,
+        "system_mib": 10858
+      },
+      "runs": [
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 1.3833,
+          "elapsed_s": 2.0836,
+          "decode_tps": 44.276,
+          "server_tps": 44.2721796479362,
+          "finish": "length"
+        },
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 0.9751,
+          "elapsed_s": 1.6696,
+          "decode_tps": 44.647,
+          "server_tps": 44.63925720276015,
+          "finish": "length"
+        },
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 0.9526,
+          "elapsed_s": 1.6384,
+          "decode_tps": 45.212,
+          "server_tps": 45.21019825401131,
+          "finish": "length"
+        }
+      ],
+      "startup_s": 8.513,
+      "warmup": {
+        "input": 32,
+        "output": 8,
+        "ttft_s": 0.6265,
+        "elapsed_s": 0.8455,
+        "decode_tps": 32.004,
+        "server_tps": 31.984501224549476,
+        "finish": "length"
+      },
+      "peak": {
+        "gpu_mib": 11184,
+        "system_mib": 24133,
+        "working_set_mib": 13180
+      }
+    },
+    {
+      "context": 131072,
+      "kv": "f16",
+      "baseline": {
+        "gpu_mib": 1404,
+        "system_mib": 10927
+      },
+      "runs": [
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 1.8885,
+          "elapsed_s": 2.764,
+          "decode_tps": 35.418,
+          "server_tps": 35.414162923427725,
+          "finish": "length"
+        },
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 1.3557,
+          "elapsed_s": 2.2484,
+          "decode_tps": 34.737,
+          "server_tps": 34.7338157225418,
+          "finish": "length"
+        },
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 1.2636,
+          "elapsed_s": 2.1347,
+          "decode_tps": 35.599,
+          "server_tps": 35.59438022146594,
+          "finish": "length"
+        }
+      ],
+      "startup_s": 7.822,
+      "warmup": {
+        "input": 32,
+        "output": 8,
+        "ttft_s": 0.7502,
+        "elapsed_s": 1.0129,
+        "decode_tps": 26.669,
+        "server_tps": 26.656917850995445,
+        "finish": "length"
+      },
+      "peak": {
+        "gpu_mib": 11156,
+        "system_mib": 23982,
+        "working_set_mib": 12731
+      }
+    },
+    {
+      "context": 131072,
+      "kv": "q8_0",
+      "baseline": {
+        "gpu_mib": 1409,
+        "system_mib": 11206
+      },
+      "runs": [
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 1.4765,
+          "elapsed_s": 2.2355,
+          "decode_tps": 40.852,
+          "server_tps": 40.850319159590335,
+          "finish": "length"
+        },
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 1.0522,
+          "elapsed_s": 1.7936,
+          "decode_tps": 41.823,
+          "server_tps": 41.81837067533971,
+          "finish": "length"
+        },
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 1.1081,
+          "elapsed_s": 1.8896,
+          "decode_tps": 39.677,
+          "server_tps": 39.6721798199139,
+          "finish": "length"
+        }
+      ],
+      "startup_s": 8.841,
+      "warmup": {
+        "input": 32,
+        "output": 8,
+        "ttft_s": 0.7187,
+        "elapsed_s": 1.0,
+        "decode_tps": 24.907,
+        "server_tps": 24.893491418857888,
+        "finish": "length"
+      },
+      "peak": {
+        "gpu_mib": 11264,
+        "system_mib": 24639,
+        "working_set_mib": 13116
+      }
+    },
+    {
+      "context": 262144,
+      "kv": "q8_0",
+      "baseline": {
+        "gpu_mib": 1465,
+        "system_mib": 11474
+      },
+      "runs": [
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 1.8952,
+          "elapsed_s": 2.8039,
+          "decode_tps": 34.12,
+          "server_tps": 34.114969648681836,
+          "finish": "length"
+        },
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 1.3481,
+          "elapsed_s": 2.2653,
+          "decode_tps": 33.807,
+          "server_tps": 33.80470910502578,
+          "finish": "length"
+        },
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 1.3659,
+          "elapsed_s": 2.2647,
+          "decode_tps": 34.5,
+          "server_tps": 34.497417144993754,
+          "finish": "length"
+        }
+      ],
+      "startup_s": 7.859,
+      "warmup": {
+        "input": 32,
+        "output": 8,
+        "ttft_s": 0.8623,
+        "elapsed_s": 1.1281,
+        "decode_tps": 26.359,
+        "server_tps": 26.339950932434263,
+        "finish": "length"
+      },
+      "peak": {
+        "gpu_mib": 11317,
+        "system_mib": 25068,
+        "working_set_mib": 12639
+      }
+    },
+    {
+      "context": 262144,
+      "kv": "f16",
+      "baseline": {
+        "gpu_mib": 1573,
+        "system_mib": 12373
+      },
+      "runs": [
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 2.2967,
+          "elapsed_s": 3.392,
+          "decode_tps": 28.307,
+          "server_tps": 28.305358204308074,
+          "finish": "length"
+        },
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 1.6736,
+          "elapsed_s": 2.7048,
+          "decode_tps": 30.07,
+          "server_tps": 30.066845386582038,
+          "finish": "length"
+        },
+        {
+          "input": 272,
+          "output": 32,
+          "ttft_s": 1.5906,
+          "elapsed_s": 2.6448,
+          "decode_tps": 29.411,
+          "server_tps": 29.40836070208192,
+          "finish": "length"
+        }
+      ],
+      "startup_s": 6.849,
+      "warmup": {
+        "input": 32,
+        "output": 8,
+        "ttft_s": 0.9744,
+        "elapsed_s": 1.275,
+        "decode_tps": 23.308,
+        "server_tps": 23.29443163250705,
+        "finish": "length"
+      },
+      "peak": {
+        "gpu_mib": 11263,
+        "system_mib": 24266,
+        "working_set_mib": 11790
+      }
+    }
+  ]
+}

@@ -1,6 +1,8 @@
 # Local configuration and user data
 /settings.json
 /.local-check/
+/measurements/
+/result-*.json
 /runtime/
 /workspace/
 /models/

@@ -1,0 +1,32 @@
+name: 问题反馈 / Bug report
+description: 报告安装、启动、文件阅读、推理或停服问题。
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: 请用合成样本复现，移除个人路径、文档内容、密钥和登录链接。
+  - type: input
+    id: environment
+    attributes:
+      label: 运行环境 / Environment
+      description: 项目版本、Windows、GPU 与显存、Python 版本，使用 DSH 时请注明 Node.js 与 DSH 版本。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤 / Reproduction steps
+      description: 包含启动入口、上下文、KV 类型、输入长度和最小复现用例。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 预期和实际结果 / Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: error
+    attributes:
+      label: 脱敏错误摘要 / Redacted error
+      render: text

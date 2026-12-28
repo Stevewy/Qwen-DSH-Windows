@@ -1,0 +1,50 @@
+{
+  "lines": 1100,
+  "chars": 44978,
+  "truth": {
+    "白桦港": [
+      "RB4827",
+      "[L0055]"
+    ],
+    "松露坡": [
+      "QN9016",
+      "[L0550]"
+    ],
+    "星砂湾": [
+      "TZ5374",
+      "[L1045]"
+    ]
+  },
+  "runs": [
+    {
+      "context": 32768,
+      "kv": "f16",
+      "method": "search",
+      "calls": [
+        {
+          "input": 3409,
+          "output": 49,
+          "elapsed_s": 10.894,
+          "finish": "stop"
+        }
+      ],
+      "answer": "白桦港 RB4827 [L0055]\n松露坡 QN9016 [L0550]\n星砂湾 TZ5374 [L1045]",
+      "marks": {
+        "白桦港": {
+          "answer": true,
+          "cited": true
+        },
+        "松露坡": {
+          "answer": true,
+          "cited": true
+        },
+        "星砂湾": {
+          "answer": true,
+          "cited": true
+        }
+      },
+      "elapsed_s": 10.914
+    }
+  ],
+  "source_tokens": 36811
+}

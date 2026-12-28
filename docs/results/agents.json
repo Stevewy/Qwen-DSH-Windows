@@ -1,0 +1,101 @@
+{
+  "context": 32768,
+  "kv": "f16",
+  "dsh": "0.2.0-rc.2",
+  "cases": [
+    {
+      "id": "active",
+      "expected": "XK8273",
+      "chat": {
+        "answer": "XK8273",
+        "input": 71,
+        "output": 7,
+        "seconds": 0.889,
+        "pass": true
+      },
+      "agent": {
+        "seconds": 7.916,
+        "tools": [
+          "read"
+        ],
+        "successful_tools": 1,
+        "evidence_seen": true,
+        "model_steps": 2,
+        "exact_candidate": true,
+        "answer": "XK8273",
+        "pass": true
+      }
+    },
+    {
+      "id": "join",
+      "expected": "CN7053",
+      "agent": {
+        "seconds": 8.039,
+        "tools": [
+          "read",
+          "read"
+        ],
+        "successful_tools": 2,
+        "evidence_seen": true,
+        "model_steps": 2,
+        "exact_candidate": true,
+        "answer": "CN7053",
+        "pass": true
+      },
+      "chat": {
+        "answer": "CN7053",
+        "input": 88,
+        "output": 6,
+        "seconds": 0.613,
+        "pass": true
+      }
+    },
+    {
+      "id": "balance",
+      "expected": "31",
+      "chat": {
+        "answer": "31",
+        "input": 107,
+        "output": 3,
+        "seconds": 0.605,
+        "pass": true
+      },
+      "agent": {
+        "seconds": 8.253,
+        "tools": [
+          "read",
+          "read"
+        ],
+        "successful_tools": 2,
+        "evidence_seen": true,
+        "model_steps": 2,
+        "exact_candidate": true,
+        "answer": "31",
+        "pass": true
+      }
+    },
+    {
+      "id": "beyond-first-read",
+      "expected": "ST6792",
+      "agent": {
+        "seconds": 7.944,
+        "tools": [
+          "grep"
+        ],
+        "successful_tools": 1,
+        "evidence_seen": true,
+        "model_steps": 2,
+        "exact_candidate": true,
+        "answer": "ST6792",
+        "pass": true
+      },
+      "chat": {
+        "answer": "ST6792",
+        "input": 1815,
+        "output": 6,
+        "seconds": 5.305,
+        "pass": true
+      }
+    }
+  ]
+}

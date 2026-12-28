@@ -6,6 +6,14 @@ Run Qwen4 on Windows with llama.cpp and one NVIDIA GPU. Use DeepSeek Harness (DS
 
 **Project credit.** [Stevewy](https://github.com/Stevewy) proposed the idea and requirements, downloaded the weights, tried the prototype on a Windows machine and reported file access, context overflow and truncated answers. **AI (OpenAI Codex) wrote the integration code, tests and documentation in this repository, ran the local checks and prepared the publication.** Credit for the model, inference engine and harness belongs to their respective upstream projects.
 
+## RTX 4070 results
+
+A 135,738-token request took 481.15 seconds on the reference PC. With the same 256K window, keyword retrieval followed by generation took 15.98 seconds. Both paths returned the three requested codes and correct line references. The accelerated replay below visualizes a separate 1,100-line synthetic test.
+
+![Keyword search and line-by-line answer verification](docs/media/demo.gif)
+
+[Article in Chinese](docs/12gb-35b-256k.md) · [Hardware and timing tables](docs/hardware.md) · [Reproduce](benchmarks/README.md) · [Contribute](CONTRIBUTING.md) · [Roadmap](ROADMAP.md)
+
 ## Choose an entry point
 
 | Goal | Run |
