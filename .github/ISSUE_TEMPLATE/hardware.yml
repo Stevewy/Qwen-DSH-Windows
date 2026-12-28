@@ -1,0 +1,45 @@
+name: 硬件实测 / Hardware report
+description: 分享一次本地测试，包括没有成功加载的配置。
+title: "[Hardware] GPU / VRAM / context / KV"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢实测！运行方法见 [测试指南](https://github.com/Stevewy/Qwen-DSH-Windows/blob/main/benchmarks/README.md)。
+        请勿贴出私人文档、账户名、绝对路径、认证 URL、原始日志或密钥。
+  - type: input
+    id: hardware
+    attributes:
+      label: 硬件 / Hardware
+      description: GPU 型号与显存、CPU、内存容量，注明台式机或笔记本。
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: 软件版本 / Versions
+      description: Windows、显卡驱动、项目版本或提交号、llama.cpp 和 DSH 版本。
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: 模型和参数 / Configuration
+      description: 权重量化、上下文窗口、KV 精度、实际输入输出 token 数、是否有其他显卡负载。
+    validations:
+      required: true
+  - type: textarea
+    id: measurements
+    attributes:
+      label: 结果 / Measurements
+      description: 预热与重复次数、首字秒数、生成 token/s、整卡峰值 MiB、进程工作集峰值 MiB。失败时说明阶段和脱敏报错。
+      render: text
+    validations:
+      required: true
+  - type: checkboxes
+    id: redacted
+    attributes:
+      label: 公开信息检查 / Privacy
+      options:
+        - label: 已检查内容，可以公开分享。
+          required: true
